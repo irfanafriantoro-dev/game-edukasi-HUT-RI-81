@@ -1,0 +1,6 @@
+{
+  "name": "Semangat Kemerdekaan RI ke-81",
+  "description": "Game edukasi interaktif HUT Kemerdekaan RI ke-81 dengan 5 mini games 17 Agustus, integrasi Google Gemini AI, sistem skor, leaderboard, dan sertifikat Pahlawan Kemerdekaan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
